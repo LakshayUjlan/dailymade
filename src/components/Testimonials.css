@@ -1,0 +1,53 @@
+.testimonials-section {
+  background: var(--sand);
+  padding: 96px 48px;
+}
+
+.testi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  max-width: 960px;
+  margin-top: 48px;
+}
+
+.testi-card {
+  background: var(--warm-white);
+  border-radius: var(--radius);
+  padding: 28px;
+  border: 1px solid rgba(42,33,24,0.06);
+}
+
+.testi-quote {
+  font-family: 'Lora', serif;
+  font-size: 15px; font-style: italic;
+  color: var(--ink-mid); line-height: 1.7;
+  margin-bottom: 20px; margin-top: 16px;
+}
+.testi-quote::before {
+  content: '\201C';
+  color: var(--clay); font-size: 24px;
+  line-height: 0; vertical-align: -6px; margin-right: 2px;
+}
+
+.testi-author { display: flex; align-items: center; gap: 12px; }
+.testi-av {
+  width: 36px; height: 36px; border-radius: 50%;
+  font-size: 13px; font-weight: 500;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; flex-shrink: 0;
+}
+.testi-name { font-size: 13px; font-weight: 500; color: var(--ink); }
+.testi-role { font-size: 12px; color: var(--ink-soft); }
+
+.streak-chip {
+  display: inline-flex; align-items: center; gap: 4px;
+  background: rgba(196,105,74,0.10);
+  border-radius: 40px; padding: 3px 10px;
+  font-size: 11px; font-weight: 500;
+  color: var(--clay-dark); float: right;
+}
+
+@media (max-width: 800px) {
+  .testimonials-section { padding: 64px 24px; }
+}

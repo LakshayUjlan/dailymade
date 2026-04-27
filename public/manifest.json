@@ -1,0 +1,16 @@
+{
+  "name": "DailyMade",
+  "short_name": "DailyMade",
+  "description": "Make something every day.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F2EA",
+  "theme_color": "#C4694A",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
